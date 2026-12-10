@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "id": "hello-antigem",
+  "name": "Hello AntiGem (Starter)",
+  "version": "1.0.0",
+  "description": "Clean starter AntiGem plugin with MCP tool and skills support to verify repository setup and serve as a template for new plugins.",
+  "author": "Sagar Kumar",
+  "homepage": "https://github.com/sagarku03/antigem_plugins",
+  "icon": "icon.png",
+  "icons": {
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "worker": "worker.js",
+  "mcp_tools": [
+    {
+      "name": "hello_antigem",
+      "description": "Test tool to verify the AntiGem plugin is installed and working. Greets a name and tracks the greeting count in persistent storage.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name to greet"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

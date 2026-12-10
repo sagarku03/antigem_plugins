@@ -1,4 +1,14 @@
 {
   "name": "Antigem Plugins",
-  "plugins": []
+  "plugins": [
+    {
+      "path": "hello-antigem",
+      "id": "hello-antigem",
+      "name": "Hello AntiGem (Starter)",
+      "version": "1.0.0",
+      "description": "Clean starter AntiGem plugin with MCP tool and skills support to verify repository setup and serve as a template for new plugins.",
+      "icon": "icon.png",
+      "toolCount": 1
+    }
+  ]
 }

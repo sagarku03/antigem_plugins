@@ -1,0 +1,21 @@
+{
+  "name": "hello-antigem",
+  "displayName": "Hello AntiGem (Starter)",
+  "version": "1.0.0",
+  "description": "Clean starter AntiGem plugin with MCP tool and skills support to verify repository setup and serve as a template for new plugins.",
+  "icon": "icon.png",
+  "author": {
+    "name": "Sagar Kumar",
+    "url": "https://github.com/sagarku03"
+  },
+  "keywords": [
+    "antigem",
+    "starter",
+    "template",
+    "mcp"
+  ],
+  "homepage": "https://github.com/sagarku03/antigem_plugins",
+  "repository": "https://github.com/sagarku03/antigem_plugins",
+  "license": "MIT",
+  "toolCount": 1
+}

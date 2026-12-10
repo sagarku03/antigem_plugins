@@ -1,0 +1,30 @@
+{
+  "name": "antigem-plugins",
+  "displayName": "Antigem Plugins",
+  "description": "Custom AntiGem plugins repository: Hello AntiGem (Starter) (v1.0.0).",
+  "owner": {
+    "name": "Sagar Kumar",
+    "url": "https://github.com/sagarku03"
+  },
+  "plugins": [
+    {
+      "name": "hello-antigem",
+      "source": "./hello-antigem",
+      "displayName": "Hello AntiGem (Starter)",
+      "description": "Clean starter AntiGem plugin with MCP tool and skills support to verify repository setup and serve as a template for new plugins.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Sagar Kumar"
+      },
+      "homepage": "https://github.com/sagarku03/antigem_plugins",
+      "icon": "icon.png",
+      "keywords": [
+        "antigem",
+        "starter",
+        "template",
+        "mcp"
+      ],
+      "toolCount": 1
+    }
+  ]
+}
